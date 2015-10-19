@@ -1,0 +1,1 @@
+![test](https://github.com/Hiroyuky/bainarization/blob/master/readme_pic/yu_raw.png)
